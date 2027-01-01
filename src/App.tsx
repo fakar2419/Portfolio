@@ -186,7 +186,7 @@ function App() {
             >
               {theme === 'dark' ? <Sun size={17} /> : <Moon size={17} />}
             </button>
-            <a className="button button-small button-resume" href="/fakar-uddin-resume.html" download="Fakar-Uddin-Resume.html">
+            <a className="button button-small button-resume" href={`${import.meta.env.BASE_URL}fakar-uddin-resume.html`} download="Fakar-Uddin-Resume.html">
               <Download size={15} /> <span>Download Resume</span>
             </a>
             <button

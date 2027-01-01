@@ -2,6 +2,12 @@
 
 A responsive React + TypeScript portfolio built with Vite, Framer Motion, and Lucide icons. The design is dark-first with a persistent light/dark toggle, accessible navigation, project detail dialogs, and print-ready resume download.
 
+## Live site
+
+https://fakar2419.github.io/Portfolio/
+
+The GitHub Actions workflow deploys the site on pushes to `main`. For the first deployment, set **Repository Settings → Pages → Build and deployment → Source** to **GitHub Actions**.
+
 ## Run locally
 
 1. Install Node.js 20+ and npm.
@@ -20,4 +26,4 @@ When a Formspree endpoint is configured, the form posts the message and reports 
 - Update the academic period or any portfolio details if needed.
 - The resume button downloads an editable HTML resume; open it and use **Print / Save as PDF** to produce a PDF.
 
-All project details, skills, internship descriptions, and education details are based on the provided information. No repository metrics, certifications, awards, or deployment claims are fabricated.
+All project details, skills, internship descriptions, and education details are based on the provided information. No repository metrics, certifications, or awards are fabricated.
