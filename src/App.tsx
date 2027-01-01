@@ -29,6 +29,7 @@ import {
 } from 'lucide-react'
 import { experiences, profile, projects, skillGroups } from './data/portfolio'
 import portraitImage from './assets/Fakaruddin.jpeg'
+import profileImage from './assets/profile.jpeg'
 import './App.css'
 
 type Theme = 'dark' | 'light'
@@ -161,7 +162,7 @@ function App() {
       <header className="site-header">
         <div className="nav-shell">
           <a className="wordmark" href="#home" onClick={() => setMenuOpen(false)} aria-label="Fakar Uddin, home">
-            <span className="wordmark-mark">f<span>.</span></span>
+            <img className="wordmark-avatar" src={profileImage} alt="" />
             <span>fakar<span className="wordmark-muted">uddin</span></span>
           </a>
           <nav className={`main-nav ${menuOpen ? 'is-open' : ''}`} aria-label="Main navigation">
@@ -377,7 +378,7 @@ function App() {
       </main>
 
       <footer className="site-footer">
-        <div className="section-wrap footer-inner"><a href="#home" className="footer-brand" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}><span className="wordmark-mark">f<span>.</span></span><span>Designed & built by <b>Fakar Uddin</b></span></a><span className="copyright">© 2027 Fakar Uddin. All rights reserved.</span><div className="footer-social"><a href={profile.github} target="_blank" rel="noreferrer" aria-label="GitHub"><Github size={16} /></a><a href={profile.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn"><Linkedin size={16} /></a>{contactEmail && <a href={`mailto:${contactEmail}`} aria-label="Email"><Mail size={16} /></a>}<button type="button" onClick={() => window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' })}>Back to top <ArrowUpRight size={14} /></button></div></div>
+        <div className="section-wrap footer-inner"><a href="#home" className="footer-brand" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}><img className="wordmark-avatar" src={profileImage} alt="" /><span>Designed & built by <b>Fakar Uddin</b></span></a><span className="copyright">© 2027 Fakar Uddin. All rights reserved.</span><div className="footer-social"><a href={profile.github} target="_blank" rel="noreferrer" aria-label="GitHub"><Github size={16} /></a><a href={profile.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn"><Linkedin size={16} /></a>{contactEmail && <a href={`mailto:${contactEmail}`} aria-label="Email"><Mail size={16} /></a>}<button type="button" onClick={() => window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' })}>Back to top <ArrowUpRight size={14} /></button></div></div>
       </footer>
 
       <button className="back-top" type="button" aria-label="Back to top" onClick={() => window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' })}><ArrowUpRight size={17} /></button>
