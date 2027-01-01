@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+  font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: #f2f3f6;
+  background: #090a0d;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  --bg: #090a0d;
+  --bg-soft: #0e1015;
+  --surface: #111319;
+  --surface-raised: #151821;
+  --surface-glass: rgba(15, 17, 22, .82);
+  --text: #f2f3f6;
+  --text-soft: #c2c6d0;
+  --muted: #8b909d;
+  --subtle: #656b78;
+  --border: rgba(255,255,255,.085);
+  --border-strong: rgba(255,255,255,.14);
+  --accent: #87a8ff;
+  --accent-bright: #a7bdff;
+  --accent-soft: rgba(106,145,255,.13);
+  --accent-line: rgba(126,158,255,.34);
+  --mint: #85d9bd;
+  --shadow: 0 24px 80px rgba(0,0,0,.32);
+  --mono: 'DM Mono', 'SFMono-Regular', Consolas, monospace;
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+  color: #18202d;
+  background: #f7f8fb;
+  --bg: #f7f8fb;
+  --bg-soft: #eff1f6;
+  --surface: #fff;
+  --surface-raised: #fff;
+  --surface-glass: rgba(255,255,255,.86);
+  --text: #18202d;
+  --text-soft: #3c4656;
+  --muted: #657084;
+  --subtle: #8590a2;
+  --border: rgba(24,32,45,.095);
+  --border-strong: rgba(24,32,45,.16);
+  --accent: #416ce2;
+  --accent-bright: #3158c3;
+  --accent-soft: rgba(65,108,226,.1);
+  --accent-line: rgba(65,108,226,.27);
+  --mint: #318b6d;
+  --shadow: 0 24px 70px rgba(31,45,75,.1);
+}
+
+* { box-sizing: border-box; }
+html { min-width: 320px; scroll-behavior: smooth; scroll-padding-top: 88px; }
+body { min-width: 320px; margin: 0; background: var(--bg); color: var(--text); transition: background .28s ease, color .28s ease; }
+body, button, input, textarea { font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+button, input, textarea { font-size: inherit; }
+button { color: inherit; }
+a { color: inherit; text-decoration: none; }
+button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+::selection { color: #fff; background: #526fd1; }
+#root { overflow: clip; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
