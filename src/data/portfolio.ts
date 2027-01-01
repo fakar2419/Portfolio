@@ -2,6 +2,8 @@ export const profile = {
   name: 'Fakar Uddin',
   title: 'Computer Science & Engineering Student',
   location: 'Assam, India',
+  email: 'fakar2419@gmail.com',
+  phone: '+917827125821',
   github: 'https://github.com/fakar2419',
   linkedin: 'https://www.linkedin.com/in/fakar-uddin-a99597313/',
   graduation: '2027',

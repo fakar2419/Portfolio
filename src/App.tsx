@@ -58,7 +58,7 @@ function App() {
   const [formMessage, setFormMessage] = useState('')
   const [submitting, setSubmitting] = useState(false)
   const reduceMotion = useReducedMotion()
-  const contactEmail = import.meta.env.VITE_CONTACT_EMAIL?.trim() ?? ''
+  const contactEmail = import.meta.env.VITE_CONTACT_EMAIL?.trim() || profile.email
   const contactEndpoint = import.meta.env.VITE_FORMSPREE_ENDPOINT?.trim() ?? ''
 
   useEffect(() => {
@@ -365,9 +365,9 @@ function App() {
               <div className="contact-links">
                 <a href={profile.linkedin} target="_blank" rel="noreferrer"><span className="contact-link-icon"><Linkedin size={17} /></span><span><small>CONNECT ON LINKEDIN</small><b>Fakar Uddin</b></span><ArrowUpRight size={15} /></a>
                 <a href={profile.github} target="_blank" rel="noreferrer"><span className="contact-link-icon"><Github size={17} /></span><span><small>EXPLORE MY CODE</small><b>github.com/fakar2419</b></span><ArrowUpRight size={15} /></a>
-                {contactEmail ? <a href={`mailto:${contactEmail}`}><span className="contact-link-icon"><Mail size={17} /></span><span><small>EMAIL ME</small><b>{contactEmail}</b></span><ArrowUpRight size={15} /></a> : <div className="contact-link contact-placeholder"><span className="contact-link-icon"><Mail size={17} /></span><span><small>EMAIL</small><b>Add your professional email</b></span><span className="placeholder-editable">PLACEHOLDER</span></div>}
+                <a href={`mailto:${contactEmail}`}><span className="contact-link-icon"><Mail size={17} /></span><span><small>EMAIL ME</small><b>{contactEmail}</b></span><ArrowUpRight size={15} /></a>
               </div>
-              <div className="phone-placeholder"><span><span className="phone-placeholder-icon"><MapPin size={15} /></span>Based in Assam, India</span><span className="placeholder-editable">PHONE: ADD NUMBER</span></div>
+              <div className="phone-placeholder"><span><span className="phone-placeholder-icon"><MapPin size={15} /></span>Based in Assam, India</span><a className="phone-contact" href={`tel:${profile.phone}`}><span className="placeholder-editable">CALL / WHATSAPP</span><b>{profile.phone}</b></a></div>
             </motion.div>
 
             <motion.form className="contact-form" onSubmit={handleContactSubmit} {...reveal} transition={{ ...reveal.transition, delay: 0.1 }}>

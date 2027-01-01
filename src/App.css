@@ -251,6 +251,9 @@
 .contact-placeholder { opacity: .8; }
 .phone-placeholder { display: flex; justify-content: space-between; gap: 10px; margin-top: 15px; color: var(--muted); font-size: 9px; }
 .phone-placeholder > span:first-child { display: inline-flex; align-items: center; gap: 7px; }
+.phone-contact { display: inline-flex; align-items: center; gap: 8px; color: var(--text-soft); transition: color .2s; }
+.phone-contact:hover { color: var(--accent-bright); }
+.phone-contact b { font-size: 9px; font-weight: 500; }
 .phone-placeholder-icon { display: grid; width: 23px; height: 23px; place-items: center; border: 1px solid var(--border); border-radius: 7px; color: var(--muted); }
 .contact-form { padding: 25px; border: 1px solid var(--border-strong); border-radius: 13px; background: linear-gradient(145deg, var(--surface), rgba(255,255,255,.012)); box-shadow: 0 16px 55px rgba(0,0,0,.08); }
 .form-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 20px; padding-bottom: 15px; border-bottom: 1px solid var(--border); color: var(--text-soft); font: 9px var(--mono); letter-spacing: .6px; }

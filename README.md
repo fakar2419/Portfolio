@@ -20,7 +20,7 @@ When a Formspree endpoint is configured, the form posts the message and reports 
 
 ## Personalize before publishing
 
-- Add your real email and phone in `src/App.tsx`, `.env.local`, and `public/fakar-uddin-resume.html`.
+- The supplied email and phone are displayed on the site and resume; update them in `src/data/portfolio.ts` and `public/fakar-uddin-resume.html` if they change.
 - Replace internship date placeholders in `src/data/portfolio.ts`.
 - Add verified repository/demo URLs and credentials in `src/data/portfolio.ts` only when available.
 - Update the academic period or any portfolio details if needed.
