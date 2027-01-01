@@ -28,6 +28,7 @@ import {
   X,
 } from 'lucide-react'
 import { experiences, profile, projects, skillGroups } from './data/portfolio'
+import portraitImage from './assets/Fakaruddin.jpeg'
 import './App.css'
 
 type Theme = 'dark' | 'light'
@@ -225,30 +226,20 @@ function App() {
             </div>
           </div>
 
-          <div className="hero-visual" aria-label="Decorative code workspace illustration">
+          <div className="hero-visual" aria-label="Portrait and professional focus">
             <div className="visual-orbit orbit-one" />
             <div className="visual-orbit orbit-two" />
             <div className="visual-glow" />
-            <div className="code-window">
-              <div className="window-topbar">
-                <div className="window-dots"><i /><i /><i /></div>
-                <span>fakar / workspace</span>
-                <span className="window-lock"><ShieldCheck size={14} /></span>
-              </div>
-              <div className="window-tabs"><span className="tab-active"><Code2 size={13} /> model.py</span><span>analytics.ipynb</span><span className="tab-plus">+</span></div>
-              <div className="code-content" aria-hidden="true">
-                <div className="code-line"><b>01</b><span><em>class</em> <strong>IntelligentSystems</strong>:</span></div>
-                <div className="code-line"><b>02</b><span>&nbsp;&nbsp;<em>def</em> <strong>build</strong>(<i>self</i>, data):</span></div>
-                <div className="code-line"><b>03</b><span>&nbsp;&nbsp;&nbsp;&nbsp;insights = <mark>analyze</mark>(data)</span></div>
-                <div className="code-line"><b>04</b><span>&nbsp;&nbsp;&nbsp;&nbsp;solution = <mark>learn</mark>(insights)</span></div>
-                <div className="code-line"><b>05</b><span>&nbsp;&nbsp;&nbsp;&nbsp;<i>return</i> solution</span></div>
-                <div className="code-cursor" />
-              </div>
-              <div className="window-status"><span><span className="status-dot" /> Systems online</span><span>Python 3.12</span><span>UTF-8</span></div>
+            <div className="portrait-frame">
+              <img src={portraitImage} alt="Fakar Uddin outdoors in a blazer" fetchPriority="high" />
+              <div className="portrait-overlay" />
+              <div className="portrait-meta"><span className="portrait-meta-mark">FU<span>.</span></span><span><b>Fakar Uddin</b><small>Software · AI/ML · Data</small></span><span className="portrait-online"><i /> OPEN TO OPPORTUNITIES</span></div>
+              <span className="portrait-corner portrait-corner-tl" />
+              <span className="portrait-corner portrait-corner-br" />
             </div>
+            <div className="portrait-caption"><span>COMPUTER SCIENCE & ENGINEERING</span><span className="caption-line" /></div>
             <div className="float-chip chip-ai"><span className="chip-icon chip-violet"><Cpu size={15} /></span><span><b>AI / ML</b><small>Learning by building</small></span></div>
             <div className="float-chip chip-data"><span className="chip-icon chip-blue"><BarChart3 size={15} /></span><span><b>Data insights</b><small>From signal to story</small></span></div>
-            <div className="visual-caption"><span>01 — A curious mind, building forward</span><span className="caption-line" /></div>
           </div>
           <div className="hero-bottomline"><span>BASED IN ASSAM, INDIA</span><span>SCROLL TO EXPLORE <ChevronRight size={14} /></span></div>
         </section>
